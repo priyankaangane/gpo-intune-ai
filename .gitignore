@@ -16,3 +16,8 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+node_modules/
+exports/
+sample_data/real/
+chroma_db/
